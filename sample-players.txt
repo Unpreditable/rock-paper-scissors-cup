@@ -1,0 +1,11 @@
+# One person per line. Write only a name to give that person a random hand.
+Dana: RPSSRPRPSR
+Marcus: PPRSPSRRSP
+Priya: SRPPSRSPRS
+Tomasz: RRRPSSPRPS
+Aiko: PSRSPPRSRP
+Leo
+Noor: RSPRPSSRPP
+Sofia: PRSSPRPRSS
+Kwame
+Ingrid: SSRPRPPSRR

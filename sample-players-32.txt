@@ -1,0 +1,34 @@
+# One person per line: name, colon, 10 turns (R = rock, P = paper, S = scissors).
+# Write only a name to give that person a random hand.
+Dana: RSSRSPRRPP
+Marcus: SSRRSRPSPR
+Priya
+Tomasz: SRSPSRRSPR
+Aiko: PPSRRRPSPR
+Leo: SRPRSPPPRP
+Noor: SRRSPRRRPR
+Sofia: PRSPRRRRPP
+Kwame: SPPPRPSPRS
+Ingrid
+Mateo: SPRRPPSRSP
+Hana: PPSPSSSSSP
+Oliver: RPPPRRPRRS
+Zara: SSPRRPPPPP
+Viktor: RSSSRRSSRR
+Chloe: PPPRPPSRSS
+Ravi: SSRPRPSRRS
+Elena
+Jonas: PRSRSPPPSR
+Amara: PRRPPRPSSP
+Yusuf: SSPSSPRRSS
+Freya: SRRPSSPPPR
+Diego: RRSPSRPRRS
+Mei: RPSPSSPSRS
+Lucas
+Anika: SRRSRRSSRP
+Omar: RSPSRPRSSR
+Greta: SRRRPSSRSP
+Felix: SRPRRPSPPS
+Naomi: RPRRSRRPRP
+Pavel
+Isla: SSPPPSSSRP
