@@ -2,9 +2,11 @@
 
 An animated Rock Paper Scissors knockout tournament for team events, in one HTML file.
 
+**Play it online:** https://unpreditable.github.io/rock-paper-scissors-cup/
+
 ## Run it
 
-1. Open `rock-paper-scissors-cup.html` in a browser (it works offline).
+1. Open the link above, or open `rock-paper-scissors-cup.html` in a browser (it works offline).
 2. Load a players file, for example `sample-players-20.txt`.
 3. Click **Draw the names** and play the cup through to the champion and the stats.
 
