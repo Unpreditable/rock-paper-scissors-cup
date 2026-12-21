@@ -20,7 +20,7 @@ Marcus: SSSSPPPPSS
 Leo
 ```
 
-A name without turns gets a random hand. Lines starting with `#` are ignored. 4 to 32 players.
+A name without turns gets a random hand. Everything after `#` on a line is a note and is ignored. 4 to 32 players.
 
 ## Rules
 
